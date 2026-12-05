@@ -1,0 +1,28 @@
+# 数据库文件一律不入库（二进制、易冲突）
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+data/*.sqlite
+data/*.sqlite3
+
+# 备份产物
+backups/
+*.bak
+*.dump
+
+# 保留目录占位
+!data/.gitkeep
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 本地环境
+.env
+.venv/
+__pycache__/
+*.pyc
