@@ -63,4 +63,4 @@ git push -u origin main
 
 ## 许可
 
-MIT，见 [LICENSE](LICENSE)。
+个人非商用免费：**PolyForm Noncommercial 1.0.0**，见 [LICENSE](LICENSE)。商用需另行付费授权，见 [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md)。
